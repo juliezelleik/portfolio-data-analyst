@@ -226,7 +226,7 @@ comme une nouvelle façon de travailler ensemble : management, facilitation, inn
                 'CPAM du Val-de-Lys</div>'
                 '<span class="pastille pastille-termine">Terminé</span>'
                 '<span class="pastille pastille-fictif">Projet fictif</span>'
-                '<span class="pastille pastille-info">Formation Guardia Cybersecurity School</span>',
+                '<span class="pastille pastille-info">Guardia Cybersecurity School</span>',
                 unsafe_allow_html=True
             )
 
