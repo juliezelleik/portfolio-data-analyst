@@ -94,8 +94,19 @@ details {
     color: #F7B1B2;
 }
 
-.pastille-encours { background: linear-gradient(135deg, #E89495, #8E4DB0); }
-.pastille-termine { background: linear-gradient(135deg, #8E4DB0, #692782); }
+.pastille-encours {
+    background: linear-gradient(135deg, #E89495, #8E4DB0);
+}
+
+.pastille-termine {
+    background: linear-gradient(135deg, #8E4DB0, #692782);
+}
+
+.pastille-info {
+    border: 1px solid #8E4DB0;
+    background: transparent;
+    color: #C9A3E0;
+}
 
 </style>
 """, unsafe_allow_html=True)
@@ -214,7 +225,8 @@ comme une nouvelle façon de travailler ensemble : management, facilitation, inn
                 '<div class="carte-titre">Projet fil rouge : '
                 'CPAM du Val-de-Lys</div>'
                 '<span class="pastille pastille-termine">Terminé</span>'
-                '<span class="pastille pastille-fictif">Projet fictif</span>',
+                '<span class="pastille pastille-fictif">Projet fictif</span>'
+                '<span class="pastille pastille-info">Formation Guardia Cybersecurity School</span>',
                 unsafe_allow_html=True
             )
 
