@@ -151,7 +151,7 @@ def page_accueil():
         margin-top:0px;
         margin-bottom:45px;
     ">
-    Data - Automatisation - Développement web
+    Facilitation - Gestion de projet - Data - Automatisation - Développement web
     </h3>
     """, unsafe_allow_html=True)
 
