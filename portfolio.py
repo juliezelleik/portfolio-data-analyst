@@ -158,15 +158,19 @@ def page_accueil():
     st.subheader("A propos")
 
     st.markdown("""
-Je m'appelle Julie Planchon, Data Analyst formée à la Guardia Cybersecurity School
-(Data Analyst et IA).
+Je m'appelle Julie Planchon, Data Analyst et IA : Direction de projets de gestion de données, 
+formée à la Guardia Cybersecurity School.
 
-Après plusieurs années d’expérience professionnelle, j’oriente mon parcours vers
-la data et le développement. J’aime comprendre les besoins métier et les transformer
-en outils concrets : analyses, automatisations, applications et sites web.
+Après 12 ans dans le service public à l'Assurance Maladie, je fais le lien entre les équipes,
+le métier et l'informatique. J'aime comprendre les besoins, organiser le travail collectif
+et les transformer en outils concrets : analyses, automatisations, applications et sites web.
+
+Facilitatrice, je conçois et j'anime des ateliers d'intelligence collective, et je pilote
+des projets en méthode agile (Scrum, Kanban).
 
 Je travaille avec Python, SQL, Power BI, Excel/VBA, Streamlit, PHP, HTML et CSS.
-Autodidacte et passionnée, je suis toujours partante pour apprendre un nouveau langage.
+Autodidacte et curieuse, je suis toujours partante pour apprendre un nouveau langage,
+comme une nouvelle façon de travailler ensemble : management, facilitation, innovation.
 """)
 
     st.divider()
